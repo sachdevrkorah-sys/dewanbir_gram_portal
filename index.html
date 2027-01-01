@@ -4,78 +4,29 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>देवांबीर ग्राम पोर्टल | DEWANBIR GRAM PORTAL</title>
+<title>देवांबीर ग्राम पोर्टल</title>
 <style>
 *{box-sizing:border-box}
-body{
- margin:0;
- font-family:Arial,sans-serif;
- background:#f2f6f2;
- color:#26352c;
-}
-header{
- background:#145b35;
- color:white;
- text-align:center;
- padding:30px 12px;
-}
-header h1{font-size:28px;margin:5px}
-header p{margin:8px}
-nav{
- background:#093f28;
- padding:14px 5px;
- text-align:center;
-}
-nav a{
- color:white;
- text-decoration:none;
- display:inline-block;
- margin:7px;
- font-weight:bold;
-}
-main{max-width:1100px;margin:auto;padding:20px}
-section{margin-bottom:25px}
-.welcome,.card{
- background:white;
- padding:23px;
- border-radius:12px;
- margin-bottom:16px;
- box-shadow:0 2px 8px #0001;
-}
+body{margin:0;font-family:Arial,sans-serif;background:#f2f6f2;color:#26352c}
+header{background:#145b35;color:white;text-align:center;padding:28px 12px}
+header h1{margin:5px;font-size:28px}
+nav{background:#093f28;padding:12px;text-align:center}
+nav a{display:inline-block;color:white;text-decoration:none;margin:7px;font-weight:bold}
+main{max-width:1100px;margin:auto;padding:18px}
+section{margin-bottom:28px;scroll-margin-top:15px}
 h2{color:#145b35}
-.grid{
- display:grid;
- grid-template-columns:repeat(auto-fit,minmax(220px,1fr));
- gap:16px;
-}
-.tola{
- background:#e4f3e8;
- padding:15px;
- border-radius:8px;
- text-align:center;
- font-weight:bold;
-}
-.details p{line-height:1.8}
-.admin{
- background:#145b35;
- color:white;
- text-align:center;
- padding:30px 15px;
- border-radius:12px;
-}
+.card{background:white;padding:20px;border-radius:12px;margin-bottom:14px;box-shadow:0 2px 8px #0001}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:14px}
+.tola{background:#e4f3e8;text-align:center;padding:15px;border-radius:8px;font-weight:bold}
+.details p{line-height:1.7}
+.notice{border-left:5px solid #e0a000}
+.admin{background:#145b35;color:white;text-align:center;padding:28px;border-radius:12px}
 .admin h2{color:white}
-.admin a{color:white}
-footer{
- background:#093f28;
- color:white;
- text-align:center;
- padding:20px;
-}
-@media(max-width:600px){
- header h1{font-size:23px}
- nav a{font-size:14px}
- main{padding:12px}
-}
+button{background:#145b35;color:white;border:0;padding:10px 15px;border-radius:6px;cursor:pointer}
+input,textarea,select{width:100%;padding:11px;margin:7px 0 14px;border:1px solid #bbb;border-radius:6px}
+small{color:#666}
+footer{background:#093f28;color:white;text-align:center;padding:20px}
+@media(max-width:600px){header h1{font-size:22px}nav a{font-size:13px}main{padding:12px}}
 </style>
 </head>
 <body>
@@ -89,22 +40,24 @@ footer{
 
 <nav>
 <a href="#home">होम</a>
-<a href="#village">हमारा गाँव</a>
-<a href="#tola">हमारे टोले</a>
-<a href="#services">जनसेवाएँ</a>
+<a href="#village">ग्राम परिचय</a>
+<a href="#tola">12 टोले</a>
+<a href="#services">योजनाएँ</a>
+<a href="#register">रजिस्टर</a>
+<a href="#meeting">बैठक</a>
+<a href="#land">जमीन विवाद</a>
+<a href="#problems">समस्याएँ</a>
 <a href="#notice">सूचनाएँ</a>
-<a href="#admin">संपर्क</a>
+<a href="#contact">संपर्क</a>
 </nav>
 
 <main>
 
-<section id="home" class="welcome">
-<h2 style="text-align:center">देवांबीर ग्राम में आपका स्वागत है</h2>
-<p style="text-align:center">
-देवांबीर ग्राम की जानकारी, जनसेवाएँ,
-विकास कार्य एवं महत्वपूर्ण सूचनाओं के लिए
-आपका अपना डिजिटल पोर्टल।
-</p>
+<section id="home">
+<div class="card" style="text-align:center">
+<h2>देवांबीर ग्राम में आपका स्वागत है</h2>
+<p>ग्राम प्रशासन, सरकारी योजनाओं, ग्रामीणों की जानकारी और गाँव के विकास का डिजिटल मंच।</p>
+</div>
 </section>
 
 <section id="village">
@@ -140,51 +93,89 @@ footer{
 </section>
 
 <section id="services">
-<h2>जनसेवाएँ एवं सरकारी योजनाएँ</h2>
+<h2>सरकारी योजनाएँ एवं जनसेवाएँ</h2>
+<div class="grid">
+<div class="card"><h3>जन्म प्रमाण पत्र</h3><p>जन्म पंजीकरण एवं प्रमाण पत्र की जानकारी।</p></div>
+<div class="card"><h3>मृत्यु प्रमाण पत्र</h3><p>मृत्यु पंजीकरण एवं मृत्यु रजिस्टर।</p></div>
+<div class="card"><h3>जाति प्रमाण पत्र</h3><p>आवेदन और आवश्यक दस्तावेजों की जानकारी।</p></div>
+<div class="card"><h3>आवास योजना</h3><p>आवास योजनाओं एवं लाभार्थियों की जानकारी।</p></div>
+<div class="card"><h3>पेंशन योजना</h3><p>वृद्धावस्था, विधवा एवं दिव्यांग पेंशन की जानकारी।</p></div>
+<div class="card"><h3>मनरेगा योजना</h3><p>रोजगार, जॉब कार्ड और कार्य संबंधी जानकारी।</p></div>
+</div>
+</section>
+
+<section id="register">
+<h2>ग्राम प्रशासन एवं रजिस्टर</h2>
+<div class="grid">
+<div class="card"><h3>जन्म रजिस्टर</h3><p>नए जन्म का निजी रिकॉर्ड सुरक्षित रखा जाएगा।</p></div>
+<div class="card"><h3>मृत्यु रजिस्टर</h3><p>मृत्यु संबंधी आवेदन और रिकॉर्ड।</p></div>
+<div class="card"><h3>विवाह रजिस्टर</h3><p>नवविवाहित जोड़ों का विवरण और विवाह की तारीख।</p></div>
+<div class="card"><h3>परिवार रजिस्टर</h3><p>परिवार के मुखिया और सदस्यों का विवरण।</p></div>
+<div class="card"><h3>मुंडा एवं ग्रामीण विवरण</h3><p>ग्रामीणों, टोले और प्रशासनिक जानकारी का रिकॉर्ड।</p></div>
+<div class="card"><h3>ग्राम विकास रजिस्टर</h3><p>विकास कार्यों और उनकी प्रगति का विवरण।</p></div>
+</div>
+</section>
+
+<section id="meeting">
+<h2>ग्रामीण बैठक एवं ग्राम सभा</h2>
+<div class="card">
+<p>बैठक की तारीख, स्थान, उपस्थित ग्रामीण, प्रस्ताव, निर्णय और कार्यवाही की प्रति यहाँ सुरक्षित रखी जाएगी।</p>
+<p>बैठक के निर्णय की स्कैन कॉपी अधिकृत व्यवस्थापक द्वारा सुरक्षित रखी जाएगी।</p>
+</div>
+</section>
+
+<section id="land">
+<h2>जमीन विवाद, मुंडा का फैसला एवं समझौता</h2>
 <div class="grid">
 <div class="card">
-<h3>जन्म प्रमाण पत्र</h3>
-<p>जन्म प्रमाण पत्र संबंधी जानकारी।</p>
+<h3>जमीन विवाद आवेदन</h3>
+<p>दोनों पक्षों की जानकारी, विवाद का विवरण और संबंधित जमीन के कागजात।</p>
 </div>
 <div class="card">
-<h3>मृत्यु प्रमाण पत्र</h3>
-<p>मृत्यु प्रमाण पत्र संबंधी जानकारी।</p>
+<h3>मुंडा का लिखित फैसला</h3>
+<p>बैठक, सुनवाई, निर्णय और लिखित कार्यवाही की प्रति।</p>
 </div>
 <div class="card">
-<h3>जाति प्रमाण पत्र</h3>
-<p>जाति प्रमाण पत्र संबंधी जानकारी।</p>
+<h3>आपसी समझौता पत्र</h3>
+<p>दोनों पक्षों की सहमति, गवाहों के हस्ताक्षर और समझौते का रिकॉर्ड।</p>
 </div>
 <div class="card">
-<h3>आवास योजना</h3>
-<p>आवास योजना की जानकारी।</p>
+<h3>सरकारी अमीन की नापी</h3>
+<p>नापी आवेदन, रिपोर्ट और उपलब्ध सरकारी दस्तावेज।</p>
+</div>
 </div>
 <div class="card">
-<h3>पेंशन योजना</h3>
-<p>पेंशन योजना की जानकारी।</p>
+<h3>निजी रिकॉर्ड देखने की अनुमति</h3>
+<p>आवेदन, मुंडा की लिखित अनुमति तथा कम से कम 15 ग्रामीणों के हस्ताक्षर या अंगूठे के निशान और पहचान सत्यापन का रिकॉर्ड रखा जाएगा।</p>
+<p>पहचान पत्रों की प्रतियाँ सार्वजनिक नहीं होंगी। आवश्यकता अनुसार सुरक्षित और सीमित सत्यापन होगा।</p>
+<p>अनुमति और हस्ताक्षर की जाँच के बाद ही अधिकृत व्यक्ति को संबंधित रिकॉर्ड दिखाया जाएगा।</p>
 </div>
-<div class="card">
-<h3>मनरेगा योजना</h3>
-<p>रोजगार एवं मनरेगा की जानकारी।</p>
-</div>
+</section>
+
+<section id="problems">
+<h2>ग्रामीण समस्याएँ एवं समाधान</h2>
+<div class="grid">
+<div class="card"><h3>सड़क एवं नाली</h3><p>सड़क, नाली और जल निकासी की समस्या।</p></div>
+<div class="card"><h3>पेयजल</h3><p>चापाकल, कुआँ और पानी की समस्या।</p></div>
+<div class="card"><h3>बिजली</h3><p>बिजली और स्ट्रीट लाइट संबंधी समस्या।</p></div>
+<div class="card"><h3>जमीन एवं अन्य विवाद</h3><p>आवेदन और समाधान की स्थिति।</p></div>
 </div>
 </section>
 
 <section id="notice">
-<h2>महत्वपूर्ण सूचनाएँ</h2>
-<div class="card">
-<p>ग्राम की नई सूचनाएँ एवं घोषणाएँ यहाँ प्रकाशित की जाएँगी।</p>
+<h2>महत्वपूर्ण सूचनाएँ एवं घोषणाएँ</h2>
+<div class="card notice">
+<p>ग्राम की नई सूचनाएँ, सरकारी घोषणाएँ और जरूरी संदेश यहाँ प्रकाशित किए जाएँगे।</p>
 </div>
 </section>
 
-<section id="admin">
+<section id="contact">
 <div class="admin">
-<h2>वेबसाइट संचालक एवं संपर्क</h2>
+<h2>वेबसाइट संचालक</h2>
 <h3>इमरान कोडाह (Emran Korah)</h3>
-<p>देवांबीर ग्राम पोर्टल के संचालक</p>
+<p>DEWANBIR GRAM PORTAL</p>
 <p>संपर्क नंबर: +91-8287717394</p>
-<p>
-<a href="tel:+918287717394">संपर्क करने के लिए यहाँ क्लिक करें</a>
-</p>
+<a style="color:white" href="tel:+918287717394">संपर्क करें</a>
 </div>
 </section>
 
@@ -192,7 +183,198 @@ footer{
 
 <footer>
 <p>© 2027 DEWANBIR GRAM PORTAL</p>
-<p>देवांबीर ग्राम, पश्चिमी सिंहभूम, झारखंड</p>
+<p>ग्राम देवांबीर, जिला पश्चिमी सिंहभूम, झारखंड</p>
+<p>संचालक: इमरान कोडाह (Emran Korah)</p>
+</footer>
+
+</body>
+</html>
+
+<!DOCTYPE html>
+<html lang="hi">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>देवांबीर ग्राम पोर्टल</title>
+<style>
+*{box-sizing:border-box}
+body{margin:0;font-family:Arial,sans-serif;background:#f2f6f2;color:#26352c}
+header{background:#145b35;color:white;text-align:center;padding:28px 12px}
+header h1{margin:5px;font-size:28px}
+nav{background:#093f28;padding:12px;text-align:center}
+nav a{display:inline-block;color:white;text-decoration:none;margin:7px;font-weight:bold}
+main{max-width:1100px;margin:auto;padding:18px}
+section{margin-bottom:28px;scroll-margin-top:15px}
+h2{color:#145b35}
+.card{background:white;padding:20px;border-radius:12px;margin-bottom:14px;box-shadow:0 2px 8px #0001}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:14px}
+.tola{background:#e4f3e8;text-align:center;padding:15px;border-radius:8px;font-weight:bold}
+.details p{line-height:1.7}
+.notice{border-left:5px solid #e0a000}
+.admin{background:#145b35;color:white;text-align:center;padding:28px;border-radius:12px}
+.admin h2{color:white}
+button{background:#145b35;color:white;border:0;padding:10px 15px;border-radius:6px;cursor:pointer}
+input,textarea,select{width:100%;padding:11px;margin:7px 0 14px;border:1px solid #bbb;border-radius:6px}
+small{color:#666}
+footer{background:#093f28;color:white;text-align:center;padding:20px}
+@media(max-width:600px){header h1{font-size:22px}nav a{font-size:13px}main{padding:12px}}
+</style>
+</head>
+<body>
+
+<header>
+<h1>देवांबीर ग्राम पोर्टल</h1>
+<h2 style="color:white">DEWANBIR GRAM PORTAL</h2>
+<p>ग्राम पंचायत देवांबीर, झारखंड</p>
+<p>हमारा गाँव - हमारी पहचान - हमारा विकास</p>
+</header>
+
+<nav>
+<a href="#home">होम</a>
+<a href="#village">ग्राम परिचय</a>
+<a href="#tola">12 टोले</a>
+<a href="#services">योजनाएँ</a>
+<a href="#register">रजिस्टर</a>
+<a href="#meeting">बैठक</a>
+<a href="#land">जमीन विवाद</a>
+<a href="#problems">समस्याएँ</a>
+<a href="#notice">सूचनाएँ</a>
+<a href="#contact">संपर्क</a>
+</nav>
+
+<main>
+
+<section id="home">
+<div class="card" style="text-align:center">
+<h2>देवांबीर ग्राम में आपका स्वागत है</h2>
+<p>ग्राम प्रशासन, सरकारी योजनाओं, ग्रामीणों की जानकारी और गाँव के विकास का डिजिटल मंच।</p>
+</div>
+</section>
+
+<section id="village">
+<h2>ग्राम परिचय</h2>
+<div class="card details">
+<p><b>ग्राम:</b> देवांबीर</p>
+<p><b>पंचायत:</b> देवांबीर</p>
+<p><b>पोस्ट:</b> देवांबीर</p>
+<p><b>थाना:</b> सोनुआ</p>
+<p><b>थाना नंबर:</b> 13</p>
+<p><b>जिला:</b> पश्चिमी सिंहभूम</p>
+<p><b>राज्य:</b> झारखंड</p>
+<p><b>पिन कोड:</b> 833105</p>
+</div>
+</section>
+
+<section id="tola">
+<h2>देवांबीर ग्राम के 12 टोले</h2>
+<div class="grid">
+<div class="tola">1. देवांबीर</div>
+<div class="tola">2. कुंकाल साई</div>
+<div class="tola">3. चितान साई</div>
+<div class="tola">4. बाजू साई</div>
+<div class="tola">5. स्कूल साई</div>
+<div class="tola">6. कडिया साई</div>
+<div class="tola">7. लतार साई</div>
+<div class="tola">8. बासा साई</div>
+<div class="tola">9. मुदुवेसाई</div>
+<div class="tola">10. रामोसाई</div>
+<div class="tola">11. मातोवा साई</div>
+<div class="tola">12. टेपासाई</div>
+</div>
+</section>
+
+<section id="services">
+<h2>सरकारी योजनाएँ एवं जनसेवाएँ</h2>
+<div class="grid">
+<div class="card"><h3>जन्म प्रमाण पत्र</h3><p>जन्म पंजीकरण एवं प्रमाण पत्र की जानकारी।</p></div>
+<div class="card"><h3>मृत्यु प्रमाण पत्र</h3><p>मृत्यु पंजीकरण एवं मृत्यु रजिस्टर।</p></div>
+<div class="card"><h3>जाति प्रमाण पत्र</h3><p>आवेदन और आवश्यक दस्तावेजों की जानकारी।</p></div>
+<div class="card"><h3>आवास योजना</h3><p>आवास योजनाओं एवं लाभार्थियों की जानकारी।</p></div>
+<div class="card"><h3>पेंशन योजना</h3><p>वृद्धावस्था, विधवा एवं दिव्यांग पेंशन की जानकारी।</p></div>
+<div class="card"><h3>मनरेगा योजना</h3><p>रोजगार, जॉब कार्ड और कार्य संबंधी जानकारी।</p></div>
+</div>
+</section>
+
+<section id="register">
+<h2>ग्राम प्रशासन एवं रजिस्टर</h2>
+<div class="grid">
+<div class="card"><h3>जन्म रजिस्टर</h3><p>नए जन्म का निजी रिकॉर्ड सुरक्षित रखा जाएगा।</p></div>
+<div class="card"><h3>मृत्यु रजिस्टर</h3><p>मृत्यु संबंधी आवेदन और रिकॉर्ड।</p></div>
+<div class="card"><h3>विवाह रजिस्टर</h3><p>नवविवाहित जोड़ों का विवरण और विवाह की तारीख।</p></div>
+<div class="card"><h3>परिवार रजिस्टर</h3><p>परिवार के मुखिया और सदस्यों का विवरण।</p></div>
+<div class="card"><h3>मुंडा एवं ग्रामीण विवरण</h3><p>ग्रामीणों, टोले और प्रशासनिक जानकारी का रिकॉर्ड।</p></div>
+<div class="card"><h3>ग्राम विकास रजिस्टर</h3><p>विकास कार्यों और उनकी प्रगति का विवरण।</p></div>
+</div>
+</section>
+
+<section id="meeting">
+<h2>ग्रामीण बैठक एवं ग्राम सभा</h2>
+<div class="card">
+<p>बैठक की तारीख, स्थान, उपस्थित ग्रामीण, प्रस्ताव, निर्णय और कार्यवाही की प्रति यहाँ सुरक्षित रखी जाएगी।</p>
+<p>बैठक के निर्णय की स्कैन कॉपी अधिकृत व्यवस्थापक द्वारा सुरक्षित रखी जाएगी।</p>
+</div>
+</section>
+
+<section id="land">
+<h2>जमीन विवाद, मुंडा का फैसला एवं समझौता</h2>
+<div class="grid">
+<div class="card">
+<h3>जमीन विवाद आवेदन</h3>
+<p>दोनों पक्षों की जानकारी, विवाद का विवरण और संबंधित जमीन के कागजात।</p>
+</div>
+<div class="card">
+<h3>मुंडा का लिखित फैसला</h3>
+<p>बैठक, सुनवाई, निर्णय और लिखित कार्यवाही की प्रति।</p>
+</div>
+<div class="card">
+<h3>आपसी समझौता पत्र</h3>
+<p>दोनों पक्षों की सहमति, गवाहों के हस्ताक्षर और समझौते का रिकॉर्ड।</p>
+</div>
+<div class="card">
+<h3>सरकारी अमीन की नापी</h3>
+<p>नापी आवेदन, रिपोर्ट और उपलब्ध सरकारी दस्तावेज।</p>
+</div>
+</div>
+<div class="card">
+<h3>निजी रिकॉर्ड देखने की अनुमति</h3>
+<p>आवेदन, मुंडा की लिखित अनुमति तथा कम से कम 15 ग्रामीणों के हस्ताक्षर या अंगूठे के निशान और पहचान सत्यापन का रिकॉर्ड रखा जाएगा।</p>
+<p>पहचान पत्रों की प्रतियाँ सार्वजनिक नहीं होंगी। आवश्यकता अनुसार सुरक्षित और सीमित सत्यापन होगा।</p>
+<p>अनुमति और हस्ताक्षर की जाँच के बाद ही अधिकृत व्यक्ति को संबंधित रिकॉर्ड दिखाया जाएगा।</p>
+</div>
+</section>
+
+<section id="problems">
+<h2>ग्रामीण समस्याएँ एवं समाधान</h2>
+<div class="grid">
+<div class="card"><h3>सड़क एवं नाली</h3><p>सड़क, नाली और जल निकासी की समस्या।</p></div>
+<div class="card"><h3>पेयजल</h3><p>चापाकल, कुआँ और पानी की समस्या।</p></div>
+<div class="card"><h3>बिजली</h3><p>बिजली और स्ट्रीट लाइट संबंधी समस्या।</p></div>
+<div class="card"><h3>जमीन एवं अन्य विवाद</h3><p>आवेदन और समाधान की स्थिति।</p></div>
+</div>
+</section>
+
+<section id="notice">
+<h2>महत्वपूर्ण सूचनाएँ एवं घोषणाएँ</h2>
+<div class="card notice">
+<p>ग्राम की नई सूचनाएँ, सरकारी घोषणाएँ और जरूरी संदेश यहाँ प्रकाशित किए जाएँगे।</p>
+</div>
+</section>
+
+<section id="contact">
+<div class="admin">
+<h2>वेबसाइट संचालक</h2>
+<h3>इमरान कोडाह (Emran Korah)</h3>
+<p>DEWANBIR GRAM PORTAL</p>
+<p>संपर्क नंबर: +91-8287717394</p>
+<a style="color:white" href="tel:+918287717394">संपर्क करें</a>
+</div>
+</section>
+
+</main>
+
+<footer>
+<p>© 2027 DEWANBIR GRAM PORTAL</p>
+<p>ग्राम देवांबीर, जिला पश्चिमी सिंहभूम, झारखंड</p>
 <p>संचालक: इमरान कोडाह (Emran Korah)</p>
 </footer>
 

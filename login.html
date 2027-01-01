@@ -1,0 +1,72 @@
+
+<!DOCTYPE html>
+<html lang="hi">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>देवांबीर ग्राम पोर्टल - लॉगिन</title>
+<style>
+body {
+  font-family: Arial, sans-serif;
+  background: #f0f4f0;
+  margin: 0;
+  padding: 20px;
+}
+.container {
+  max-width: 420px;
+  margin: 50px auto;
+  background: white;
+  padding: 25px;
+  border-radius: 12px;
+  box-shadow: 0 2px 12px #ccc;
+}
+h2 { text-align: center; color: #176b38; }
+p { text-align: center; }
+label { display: block; margin-top: 18px; }
+input, select, button {
+  width: 100%;
+  padding: 12px;
+  margin-top: 8px;
+  box-sizing: border-box;
+  font-size: 16px;
+}
+button {
+  background: #176b38;
+  color: white;
+  border: 0;
+  border-radius: 6px;
+  margin-top: 22px;
+}
+.note {
+  background: #fff4d6;
+  padding: 12px;
+  border-radius: 6px;
+  font-size: 14px;
+}
+</style>
+</head>
+<body>
+<div class="container">
+<h2>देवांबीर ग्राम पोर्टल</h2>
+<p>सुरक्षित लॉगिन</p>
+
+<label>लॉगिन का प्रकार चुनें</label>
+<select>
+<option>ग्रामीण</option>
+<option>मुंडा</option>
+<option>पोर्टल संचालक</option>
+</select>
+
+<label>मोबाइल नंबर</label>
+<input type="tel" placeholder="10 अंकों का मोबाइल नंबर" maxlength="10">
+
+<button type="button" onclick="alert('OTP सुविधा अभी सर्वर से जोड़ी जानी बाकी है।')">
+OTP प्राप्त करें
+</button>
+
+<div class="note">
+ध्यान दें: यह प्रारंभिक लॉगिन पेज है। असली OTP सत्यापन और निजी रिकॉर्ड की सुरक्षा अभी सक्रिय नहीं है।
+</div>
+</div>
+</body>
+</html>

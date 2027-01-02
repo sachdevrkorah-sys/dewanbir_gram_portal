@@ -381,7 +381,29 @@ footer{background:#093f28;color:white;text-align:center;padding:20px}
 <p>ग्राम देवांबीर, जिला पश्चिमी सिंहभूम, झारखंड</p>
 <p>संचालक: इमरान कोडाह (Emran Korah)</p>
 </footer>
+<script type="module">
+  // Import the functions you need from the SDKs you need
+  import { initializeApp } from "https://www.gstatic.com/firebasejs/13.5.1/firebase-app.js";
+  import { getAnalytics } from "https://www.gstatic.com/firebasejs/13.5.1/firebase-analytics.js";
+  // TODO: Add SDKs for Firebase products that you want to use
+  // https://firebase.google.com/docs/web/setup#available-libraries
 
+  // Your web app's Firebase configuration
+  // For Firebase JS SDK v7.20.0 and later, measurementId is optional
+  const firebaseConfig = {
+    apiKey: "AIzaSyDt3YHyQlF7UYP8eNMqXGHaQuuKE0AhSr4",
+    authDomain: "dewanbirgramportal.firebaseapp.com",
+    projectId: "dewanbirgramportal",
+    storageBucket: "dewanbirgramportal.firebasestorage.app",
+    messagingSenderId: "540591261617",
+    appId: "1:540591261617:web:57ad89e6a1276a97049f90",
+    measurementId: "G-90C0ZNZ9R5"
+  };
+
+  // Initialize Firebase
+  const app = initializeApp(firebaseConfig);
+  const analytics = getAnalytics(app);
+</script>
 </body>
 </html>
  
